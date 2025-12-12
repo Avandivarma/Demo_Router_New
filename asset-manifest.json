@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Demo_Router_New/static/css/main.27444ae5.css",
+    "main.js": "/Demo_Router_New/static/js/main.84ba0e30.js",
+    "index.html": "/Demo_Router_New/index.html",
+    "main.27444ae5.css.map": "/Demo_Router_New/static/css/main.27444ae5.css.map",
+    "main.84ba0e30.js.map": "/Demo_Router_New/static/js/main.84ba0e30.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.27444ae5.css",
+    "static/js/main.84ba0e30.js"
+  ]
+}
